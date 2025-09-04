@@ -1,0 +1,37 @@
+[
+  {
+    "full_name": "Addula",
+    "email": "addu201088@rmkcet.ac.in",
+    "phone": "9392150320",
+    "experience": 2,
+    "desired_position": "AI Intern",
+    "location": "A",
+    "tech_stack": [
+      "CSS"
+    ],
+    "questions": [
+      "What is your level of experience with CSS?"
+    ],
+    "answers": []
+  },
+  {
+    "full_name": "Addula Rishitha Reddy",
+    "email": "addu201088@rmkcet.ac.in",
+    "phone": "9392150320",
+    "experience": 0,
+    "desired_position": "",
+    "location": "",
+    "tech_stack": [
+      "HTML",
+      "CSS"
+    ],
+    "questions": [
+      "What is your level of experience with HTML?",
+      "What is your level of experience with CSS?"
+    ],
+    "answers": [
+      "Advanced",
+      "Intermediate"
+    ]
+  }
+]
